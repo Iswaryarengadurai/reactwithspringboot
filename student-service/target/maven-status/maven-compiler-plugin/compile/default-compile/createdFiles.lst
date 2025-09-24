@@ -1,0 +1,4 @@
+com/example/studentservice/web/StudentController.class
+com/example/studentservice/model/Student.class
+com/example/studentservice/repo/StudentRepository.class
+com/example/studentservice/StudentServiceApplication.class
